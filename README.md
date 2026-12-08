@@ -87,6 +87,7 @@ Contributions to production open-source ecosystems including electromagnetic sim
 <!-- OSS_START -->
 | Repository | Pull Request | Scope / Impact | Status |
 |:---|:---|:---|:---:|
+| [`gprMax/gprMax`](https://github.com/gprMax/gprMax) | [#1005](https://github.com/gprMax/gprMax/pull/1005) | Validate output path safety, atomic writing and figure leak guards in plot_port and plot outputs | `MERGED` |
 | [`gprMax/gprMax`](https://github.com/gprMax/gprMax) | [#1057](https://github.com/gprMax/gprMax/pull/1057) | Stage eigenmode field and surface-impedance plot outputs atomically | `MERGED` |
 | [`matrix-org/matrix-js-sdk`](https://github.com/matrix-org/matrix-js-sdk) | [#5749](https://github.com/matrix-org/matrix-js-sdk/pull/5749) | Fix getVersions() resolving to undefined when setAccessToken() clears the cache | `MERGED` |
 | [`gprMax/gprMax`](https://github.com/gprMax/gprMax) | [#978](https://github.com/gprMax/gprMax/pull/978) | Validate output path safety and transactional writing in SFCW, FMCW, and ImpulseResponse | `MERGED` |
